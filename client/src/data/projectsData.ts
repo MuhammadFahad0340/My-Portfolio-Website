@@ -16,6 +16,7 @@ export const projectsData: Project[] = [
     id: 'ai-humanizer-ios',
     title: 'AI Humanizer — AI-Powered Text Suite',
     category: 'iOS',
+    image: '/projects/project_ai_humanizer.jpg',
     overview: 'Production 5-in-1 native iOS text tool suite built at Dzine Media featuring an AI humanizer, AI detector, plagiarism checker, grammar checker, and real-time scoring with color-coded highlighting.',
     features: [
       '5-in-1 suite: Humanizer, AI Detector, Plagiarism & Grammar Checker',
@@ -33,6 +34,7 @@ export const projectsData: Project[] = [
     id: 'alive-checker-ios',
     title: 'AliveChecker — Personal Safety Check-In App',
     category: 'iOS',
+    image: '/projects/project_alive_checker.jpg',
     overview: 'Native iOS personal safety app with a configurable check-in timer, grace period, and escalating local notifications. Missed check-ins automatically trigger an SOS flow to trusted contacts.',
     features: [
       'Check-in timer with grace period and escalating local notifications',
@@ -49,6 +51,7 @@ export const projectsData: Project[] = [
     id: 'gps-map-camera-ios',
     title: 'GPS Map Camera — Geo-Stamped Field Camera Utility',
     category: 'iOS',
+    image: '/projects/project_gps_camera.jpg',
     overview: 'Custom native iOS camera built on AVCaptureSession with live GPS, address, weather, and timestamp stamping tailored for real-estate and field survey professionals.',
     features: [
       'Custom camera built on AVCaptureSession',
@@ -65,6 +68,7 @@ export const projectsData: Project[] = [
     id: 'ai-music-generator-ios',
     title: 'AI Music Generator — AI-Powered Music Creation App',
     category: 'iOS',
+    image: '/projects/project_ai_music.jpg',
     overview: 'Native iOS AI music creation app featuring non-blocking async polling against a backend AI generation API, a custom AVPlayer audio player with real-time scrubbing, and a Firebase-backed preset track library.',
     features: [
       'Async/await polling against backend AI generation API without blocking UI',
@@ -80,6 +84,7 @@ export const projectsData: Project[] = [
     id: 'fasting-tracker-ios',
     title: 'Fasting Tracker & Timer + AI Detector',
     category: 'iOS',
+    image: '/projects/project_fasting_tracker.jpg',
     overview: 'Zero-dependency intermittent fasting iOS app with a circular progress timer, customizable schedules (14:10, 16:8, 20:4), and weekly/monthly stats charts, alongside an AI Detector companion app with 14-language localization.',
     features: [
       'Zero-dependency intermittent fasting timer with circular progress ring',
