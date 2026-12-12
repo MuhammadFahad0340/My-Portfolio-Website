@@ -71,6 +71,8 @@ const ExperienceEntry = ({ exp, isEven }: { exp: ExperienceItem, isEven: boolean
     };
   }, [isDragging, handleDrag, stopDragging]);
 
+  const hasPreview = Boolean(exp.liveUrl || exp.mockup);
+
   return (
     <div className="relative flex flex-col md:flex-row gap-8 md:gap-0 mb-32 last:mb-0 group/row">
       
@@ -107,7 +109,8 @@ const ExperienceEntry = ({ exp, isEven }: { exp: ExperienceItem, isEven: boolean
         </div>
       </div>
 
-      {/* Preview Side */}
+      {/* Preview Side (or empty spacer when no preview) */}
+      {hasPreview ? (
       <motion.div 
         initial={{ opacity: 0, scale: 0.95 }}
         whileInView={{ opacity: 1, scale: 1 }}
@@ -174,6 +177,9 @@ const ExperienceEntry = ({ exp, isEven }: { exp: ExperienceItem, isEven: boolean
           )}
         </div>
       </motion.div>
+      ) : (
+        <div className={`hidden md:block md:w-1/2 ${isEven ? 'md:order-1' : 'md:order-2'}`} />
+      )}
 
       {/* Details Side */}
       <motion.div 
