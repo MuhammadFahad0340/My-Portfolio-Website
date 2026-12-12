@@ -24,7 +24,6 @@ const Footer = () => {
           <Link href="/#portfolio" className="hover:text-white transition-colors">Projects</Link>
           <Link href="/about" className="hover:text-white transition-colors">About</Link>
           <Link href="/contact" className="hover:text-white transition-colors">Contact</Link>
-          <Link href="/resume.pdf" className="hover:text-white transition-colors">Resume</Link>
         </div>
 
         {/* Right: Socials */}

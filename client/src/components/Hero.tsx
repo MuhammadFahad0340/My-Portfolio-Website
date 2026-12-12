@@ -4,7 +4,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { motion } from 'framer-motion';
-import { FiCheck, FiArrowDown } from 'react-icons/fi';
+import { FiCheck } from 'react-icons/fi';
 
 const Hero = () => {
   return (
@@ -77,15 +77,6 @@ const Hero = () => {
             <Link href="/contact" className="px-8 py-4 bg-white text-[#0b031b] font-bold text-xs tracking-widest uppercase rounded-full hover:bg-cyan-400 hover:shadow-[0_0_25px_rgba(6,182,212,0.4)] transition-all duration-300">
               Let&apos;s Talk
             </Link>
-
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white border-b-2 border-white/30 hover:border-cyan-400 hover:text-cyan-400 pb-1.5 transition-colors duration-300"
-            >
-              Download CV <FiArrowDown className="text-sm" />
-            </a>
           </motion.div>
 
         </div>

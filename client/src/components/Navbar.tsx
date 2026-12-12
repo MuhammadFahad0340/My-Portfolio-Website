@@ -10,7 +10,6 @@ const navLinks = [
   { name: 'Experience', href: '/experience' },
   { name: 'About',      href: '/about' },
   { name: 'Contact',    href: '/contact' },
-  { name: 'Resume',     href: '/resume.pdf' },
 ];
 
 const Navbar = () => {

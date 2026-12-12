@@ -52,14 +52,6 @@ export default function Home() {
             >
               Get In Touch
             </Link>
-            <a 
-              href="/resume.pdf" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="px-8 py-4 rounded-full border border-cyan-500/50 bg-cyan-500/10 text-cyan-400 font-bold tracking-widest uppercase text-sm hover:bg-cyan-500/20 hover:scale-105 transition-all"
-            >
-              View Resume
-            </a>
           </div>
         </section>
 
