@@ -110,9 +110,10 @@ const Portfolio = () => {
                   coneSpread={22}
                   colors={['#22d3ee', '#a855f7', '#3b82f6']}
                   disableTracking={disableGlow}
+                  className="h-full"
                 >
-                  <div className="flex flex-col group cursor-pointer">
-                    {/* Image Container */}
+                  <div className="flex flex-col h-full group cursor-pointer">
+                    {/* Image / Text Preview Container */}
                     <div className="relative w-full aspect-[4/3] overflow-hidden rounded-t-2xl bg-gray-900 shadow-lg group-hover:shadow-[0_0_30px_rgba(6,182,212,0.15)] transition-shadow duration-300">
                       {project.image ? (
                         <Image 
@@ -122,11 +123,13 @@ const Portfolio = () => {
                           className="object-cover transition-transform duration-700 group-hover:scale-105"
                         />
                       ) : (
-                        <div className="absolute inset-0 bg-gradient-to-br from-[#111625] to-[#0a0f1c] flex flex-col items-center justify-center p-6 text-center border-b border-white/5">
-                           <div className="w-16 h-16 mb-4 rounded-full bg-cyan-500/10 flex items-center justify-center border border-cyan-500/20 group-hover:scale-110 transition-transform duration-500">
-                              <span className="text-2xl text-cyan-400 font-mono font-bold">{project.category.charAt(0)}</span>
-                           </div>
-                           <p className="text-xs text-gray-400 tracking-widest uppercase">Visuals Coming Soon</p>
+                        <div className="absolute inset-0 bg-gradient-to-br from-[#14102a] via-[#111625] to-[#0a0f1c] flex flex-col justify-center p-6 text-left border-b border-white/5">
+                          <h4 className="text-xl font-extrabold text-white leading-snug mb-3 line-clamp-2 group-hover:text-cyan-300 transition-colors">
+                            {project.title}
+                          </h4>
+                          <p className="text-xs text-gray-400 leading-relaxed line-clamp-4">
+                            {project.overview}
+                          </p>
                         </div>
                       )}
                       
@@ -143,11 +146,11 @@ const Portfolio = () => {
                     </div>
                     
                     {/* Text Container */}
-                    <div className="p-6">
+                    <div className="p-6 flex-1 flex flex-col justify-center">
                       <p className="text-[10px] font-black tracking-widest uppercase text-cyan-400 mb-2">
                         {project.category}
                       </p>
-                      <h3 className="text-lg font-bold text-gray-100 transition-colors group-hover:text-cyan-300">
+                      <h3 className="text-lg font-bold text-gray-100 transition-colors group-hover:text-cyan-300 line-clamp-2">
                         {project.title}
                       </h3>
                     </div>
