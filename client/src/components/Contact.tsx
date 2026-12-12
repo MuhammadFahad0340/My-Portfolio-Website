@@ -99,7 +99,7 @@ const Contact = () => {
               transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
               className="text-5xl md:text-6xl font-bold tracking-tight mb-6 text-white"
             >
-              Contact us
+              Contact Me
             </motion.h2>
             <motion.p 
               initial={{ opacity: 0, y: 20 }}
@@ -108,7 +108,7 @@ const Contact = () => {
               transition={{ duration: 0.8, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
               className="text-gray-400 text-lg leading-relaxed max-w-md"
             >
-              We are always looking for ways to improve our products and services. Contact us and let us know how we can help you.
+              Have an iOS app, full-stack web project, or collaboration in mind? Reach out and let&apos;s build something great together.
             </motion.p>
           </div>
 
@@ -119,11 +119,11 @@ const Contact = () => {
             transition={{ duration: 0.8, delay: 0.2 }}
             className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-gray-400"
           >
-            <a href="mailto:fahadfaheem178@gmail.com" className="hover:text-white transition-colors">fahadfaheem178@gmail.com</a>
+            <a href="mailto:fahadfaheem174@gmail.com" className="hover:text-white transition-colors">fahadfaheem174@gmail.com</a>
             <span className="text-gray-600">•</span>
-            <span className="hover:text-white transition-colors cursor-default">0340-7418174</span>
+            <span className="hover:text-white transition-colors cursor-default">+92-340-7418174</span>
             <span className="text-gray-600">•</span>
-            <span className="hover:text-white transition-colors cursor-default">Rawalpindi, Pakistan</span>
+            <span className="hover:text-white transition-colors cursor-default">Islamabad, Pakistan</span>
           </motion.div>
 
           {/* World Map */}

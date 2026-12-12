@@ -10,7 +10,7 @@ const AboutSummary = () => {
         </h2>
         
         <p className="text-gray-300 text-lg md:text-xl leading-relaxed mb-8 max-w-3xl">
-          I am a passionate CS graduate from NUST, actively building highly scalable web systems and innovative mobile applications. With expertise spanning the MERN stack and Flutter, I focus on crafting premium, performant digital experiences.
+          I am a CS graduate from NUST and a full-time iOS Developer at Dzine Media, building production Swift &amp; SwiftUI apps alongside scalable full-stack web platforms with Next.js, React, and Node.js.
         </p>
 
         <Link href="/about" className="group relative px-8 py-3 font-semibold tracking-wide text-white overflow-hidden rounded-full border border-cyan-500 hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] transition-all duration-300">
