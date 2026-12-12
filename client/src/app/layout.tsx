@@ -18,8 +18,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Muhammad Fahad | Portfolio",
-  description: "Full-Stack Developer & Flutter Specialist",
+  title: "Muhammad Fahad | iOS & Full-Stack Web Developer",
+  description: "iOS Developer (Swift/SwiftUI) & Full-Stack Web Developer",
 };
 
 export default function RootLayout({

@@ -8,7 +8,7 @@ import { useDeviceCapability } from '@/hooks/useDeviceCapability';
 import { projectsData } from '@/data/projectsData';
 import Link from 'next/link';
 
-const categories = ['All', 'Full Stack', 'Web App', 'Mobile / AI', 'AI / Machine Learning'];
+const categories = ['All', 'iOS', 'Full Stack', 'Web App', 'Mobile / AI', 'AI / Machine Learning'];
 
 const containerVariants = {
   hidden: { opacity: 0 },

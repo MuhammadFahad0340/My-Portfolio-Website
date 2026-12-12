@@ -13,6 +13,85 @@ export interface Project {
 
 export const projectsData: Project[] = [
   {
+    id: 'ai-humanizer-ios',
+    title: 'AI Humanizer — AI-Powered Text Suite',
+    category: 'iOS',
+    overview: 'Production 5-in-1 native iOS text tool suite built at Dzine Media featuring an AI humanizer, AI detector, plagiarism checker, grammar checker, and real-time scoring with color-coded highlighting.',
+    features: [
+      '5-in-1 suite: Humanizer, AI Detector, Plagiarism & Grammar Checker',
+      'Apple Vision OCR for live document scanning',
+      'PDF, TXT, and CSV document import',
+      'Custom SwiftUI circular ring charts and color-coded highlighting',
+      'iPad-specific adaptive layout scaling',
+      'Core Data persistence & StoreKit 2 subscription paywall'
+    ],
+    technologies: ['Swift', 'SwiftUI', 'Apple Vision', 'Core Data', 'StoreKit 2', 'MVVM'],
+    challenges: 'Maintaining 60fps UI responsiveness while running real-time text scoring, live OCR document scanning, and adaptive iPad layouts.',
+    standOut: 'A shipped production iOS app combining Apple Vision OCR, custom SwiftUI data visualizations, and full StoreKit 2 monetization.'
+  },
+  {
+    id: 'alive-checker-ios',
+    title: 'AliveChecker — Personal Safety Check-In App',
+    category: 'iOS',
+    overview: 'Native iOS personal safety app with a configurable check-in timer, grace period, and escalating local notifications. Missed check-ins automatically trigger an SOS flow to trusted contacts.',
+    features: [
+      'Check-in timer with grace period and escalating local notifications',
+      'Automated SOS flow to trusted contacts via MessageUI',
+      'Native contact picker with Core Data storage',
+      'StoreKit 2 subscription paywall with yearly and weekly tiers',
+      'Multi-language localization including RTL support'
+    ],
+    technologies: ['Swift', 'SwiftUI', 'Core Data', 'MessageUI', 'UserNotifications', 'StoreKit 2'],
+    challenges: 'Designing reliable escalating notification schedules and seamless UIKit-to-SwiftUI bridging for native contacts and SOS messaging.',
+    standOut: 'Combines critical-path personal safety UX, native iOS frameworks, and full localization tooling in a shipped App Store product.'
+  },
+  {
+    id: 'gps-map-camera-ios',
+    title: 'GPS Map Camera — Geo-Stamped Field Camera Utility',
+    category: 'iOS',
+    overview: 'Custom native iOS camera built on AVCaptureSession with live GPS, address, weather, and timestamp stamping tailored for real-estate and field survey professionals.',
+    features: [
+      'Custom camera built on AVCaptureSession',
+      'Live GPS coordinates, reverse-geocoded address, weather & timestamp stamping',
+      'Non-destructive photo editing workflow',
+      '12+ customizable geo-stamp templates',
+      'Multiple MapKit overlay modes with OpenWeatherMap & URLSession'
+    ],
+    technologies: ['Swift', 'SwiftUI', 'AVCaptureSession', 'CoreLocation', 'MapKit', 'URLSession'],
+    challenges: 'Compositing live MapKit overlays, real-time GPS/weather telemetry, and high-resolution camera capture without frame drops.',
+    standOut: 'A specialized field-utility iOS app showcasing deep mastery of AVFoundation, CoreLocation, and MapKit.'
+  },
+  {
+    id: 'ai-music-generator-ios',
+    title: 'AI Music Generator — AI-Powered Music Creation App',
+    category: 'iOS',
+    overview: 'Native iOS AI music creation app featuring non-blocking async polling against a backend AI generation API, a custom AVPlayer audio player with real-time scrubbing, and a Firebase-backed preset track library.',
+    features: [
+      'Async/await polling against backend AI generation API without blocking UI',
+      'Custom AVPlayer-based audio player with real-time scrubbing',
+      'Firebase-backed preset track library',
+      'Native file sharing via UIActivityViewController'
+    ],
+    technologies: ['Swift', 'SwiftUI', 'AVFoundation', 'Firebase', 'URLSession', 'async/await'],
+    challenges: 'Keeping media playback and background generation status polling completely fluid at 60fps using @MainActor structured concurrency.',
+    standOut: 'Demonstrates end-to-end audio engineering with AVFoundation alongside modern Swift concurrency and Firebase.'
+  },
+  {
+    id: 'fasting-tracker-ios',
+    title: 'Fasting Tracker & Timer + AI Detector',
+    category: 'iOS',
+    overview: 'Zero-dependency intermittent fasting iOS app with a circular progress timer, customizable schedules (14:10, 16:8, 20:4), and weekly/monthly stats charts, alongside an AI Detector companion app with 14-language localization.',
+    features: [
+      'Zero-dependency intermittent fasting timer with circular progress ring',
+      'Customizable fasting schedules (14:10, 16:8, 20:4)',
+      'Weekly and monthly SwiftUI statistics charts',
+      'Companion AI Detector app with 14-language localization & Pro/Free paywall'
+    ],
+    technologies: ['Swift', 'SwiftUI', 'Core Data', 'AppStorage', 'StoreKit 2'],
+    challenges: 'Delivering lightweight, zero-dependency persistence and deep 14-language localization (including RTL Arabic) backed by custom Python string-extraction tooling.',
+    standOut: 'Showcases clean SwiftUI architecture, custom charting, and production-grade multi-language localization.'
+  },
+  {
     id: 'law-firm-platform',
     title: 'M&H Advocates & Corporate Consultants Platform',
     category: 'Full Stack',

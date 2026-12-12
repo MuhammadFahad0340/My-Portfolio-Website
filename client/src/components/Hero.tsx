@@ -42,7 +42,7 @@ const Hero = () => {
             </h1>
 
             <p className="text-sm md:text-base text-gray-400 leading-relaxed max-w-xl pt-2 font-medium">
-              I am a CS Graduate from <span className="text-white font-semibold">NUST</span> and an impact-driven developer. I specialize in backend architecture design, clean interactive frontends, and cross-platform mobile products.
+              I am a CS Graduate from <span className="text-white font-semibold">NUST</span>, currently working full-time as an <span className="text-white font-semibold">iOS Developer at Dzine Media</span>. I specialize in native iOS apps (Swift &amp; SwiftUI) and full-stack web development (Next.js, React, Node.js).
             </p>
           </motion.div>
 
@@ -54,9 +54,9 @@ const Hero = () => {
             className="space-y-3"
           >
             {[
-              'Build robust & scalable web systems',
-              'Craft responsive, interactive frontends',
-              'Deliver cross-platform Flutter applications'
+              'Ship production native iOS apps in Swift & SwiftUI',
+              'Build robust & scalable full-stack web platforms',
+              'Craft responsive, interactive modern frontends'
             ].map((text) => (
               <div key={text} className="flex items-center gap-3 text-sm text-gray-300 font-semibold">
                 <div className="w-5 h-5 rounded-full bg-cyan-500/10 border border-cyan-500/30 flex items-center justify-center text-cyan-400 shrink-0">
@@ -142,7 +142,7 @@ const Hero = () => {
       <div className="w-full bg-[#111625]/60 border-y border-white/5 py-5 overflow-hidden mt-auto relative select-none">
         <div className="animate-marquee-scroll gap-16 items-center">
           {Array(4).fill([
-            'WEB DESIGN', 'APP DESIGN', 'DEVELOPMENT', 'DATABASE SYSTEM', 'CLOUD INTEGRATION'
+            'IOS DEVELOPMENT', 'SWIFT & SWIFTUI', 'WEB DEVELOPMENT', 'FULL STACK SYSTEMS', 'APP STORE READY'
           ]).flat().map((item, idx) => (
             <span key={idx} className="flex items-center gap-12 text-xs font-black uppercase tracking-[0.25em] text-gray-400 hover:text-cyan-400 transition-colors">
               <span>{item}</span>

@@ -7,33 +7,33 @@ import BorderGlow from './BorderGlow';
 
 const services = [
   {
-    icon: FiLayout,
-    title: 'FRONTEND DEVELOPMENT',
-    description: 'Building pixel-perfect, highly responsive interfaces using React.js, Next.js, TypeScript, and Tailwind CSS with CI/CD-ready architecture.',
+    icon: FiSmartphone,
+    title: 'NATIVE IOS DEVELOPMENT',
+    description: 'Building and shipping production iOS apps in Swift & SwiftUI with StoreKit 2 paywalls, Core Data, MVVM, Apple Vision OCR, and 60fps async/await concurrency.',
     active: true,
+  },
+  {
+    icon: FiLayout,
+    title: 'FRONTEND WEB DEVELOPMENT',
+    description: 'Building pixel-perfect, highly responsive web interfaces using React.js, Next.js, TypeScript, and Tailwind CSS with SSR and CI/CD-ready architecture.',
+    active: false,
   },
   {
     icon: FiServer,
     title: 'BACKEND & API DEVELOPMENT',
-    description: 'Designing secure, scalable server-side systems with Node.js, Express.js, REST APIs, JWT authentication, and role-based access control.',
-    active: false,
-  },
-  {
-    icon: FiSmartphone,
-    title: 'MOBILE APP DEVELOPMENT',
-    description: 'Delivering cross-platform mobile applications with Flutter and Dart following clean MVVM architecture with real-time sync capabilities.',
-    active: false,
-  },
-  {
-    icon: FiCpu,
-    title: 'AI & ML INTEGRATION',
-    description: 'Integrating machine learning models (YOLO, ESRGAN) with Python and Flask backends, real-time WebSocket pipelines, and computer vision workflows.',
+    description: 'Designing secure, scalable server-side systems with Node.js, Express.js, REST APIs, Firebase Auth, JWT authentication, and role-based access control.',
     active: false,
   },
   {
     icon: FiDatabase,
-    title: 'DATABASE DESIGN',
-    description: 'Architecting and managing relational and NoSQL databases including MySQL, MongoDB, Supabase, and PostgreSQL for production-grade applications.',
+    title: 'DATABASE & CLOUD ARCHITECTURE',
+    description: 'Architecting relational, NoSQL, and on-device persistence using PostgreSQL, Supabase (RLS), MongoDB, MySQL, Firebase, and Core Data.',
+    active: false,
+  },
+  {
+    icon: FiCpu,
+    title: 'AI & COMPUTER VISION INTEGRATION',
+    description: 'Integrating Apple Vision OCR, YOLO, and ESRGAN models with SwiftUI, Python/Flask backends, and real-time WebSocket pipelines.',
     active: false,
   },
 ];

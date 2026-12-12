@@ -5,6 +5,7 @@ import { motion, AnimatePresence, Variants } from 'framer-motion';
 import BorderGlow from './BorderGlow';
 import { useDeviceCapability } from '@/hooks/useDeviceCapability';
 import {
+  SiSwift, SiApple, SiXcode,
   SiReact, SiNextdotjs, SiTypescript, SiJavascript, SiHtml5, SiTailwindcss,
   SiNodedotjs, SiExpress, SiFirebase, SiMongodb, SiMysql, SiSupabase, SiPostgresql,
   SiFlutter, SiDart, SiPython, SiFlask, SiGithub, SiJira, SiTrello,
@@ -14,6 +15,16 @@ import { IconType } from 'react-icons';
 
 // ─── Icon + accent map ──────────────────────────────────────────────────────
 const skillMeta: Record<string, { icon: IconType; accent: string }> = {
+  'Swift':              { icon: SiSwift,        accent: '#F05138' },
+  'SwiftUI':            { icon: SiSwift,        accent: '#007AFF' },
+  'UIKit':              { icon: SiApple,        accent: '#A2AAAD' },
+  'Core Data':          { icon: SiApple,        accent: '#5AC8FA' },
+  'StoreKit 2':         { icon: SiApple,        accent: '#34C759' },
+  'AVFoundation':       { icon: SiApple,        accent: '#AF52DE' },
+  'CoreLocation & MapKit': { icon: SiApple,     accent: '#FF9500' },
+  'Apple Vision OCR':   { icon: SiApple,        accent: '#FF2D55' },
+  'Combine & async/await': { icon: SiSwift,     accent: '#5856D6' },
+  'Xcode':              { icon: SiXcode,        accent: '#1575F9' },
   'React.js':           { icon: SiReact,        accent: '#61DAFB' },
   'Next.js':            { icon: SiNextdotjs,    accent: '#FFFFFF' },
   'TypeScript':         { icon: SiTypescript,   accent: '#3178C6' },
@@ -54,6 +65,41 @@ type Category = { label: string; icon: string; color: string; skills: Skill[] };
 
 // ─── Data ────────────────────────────────────────────────────────────────────
 const skillCategories: Category[] = [
+  {
+    label: 'iOS Development', icon: '📱', color: 'border-cyan-500/30 bg-cyan-500/5',
+    skills: [
+      { name: 'Swift', level: 5, usedIn: [
+        { name: 'Dzine Media (6 Production Apps)', type: 'experience', description: 'Primary language across 6 shipped production iOS apps including AI Humanizer, AliveChecker, GPS Map Camera, and AI Music Generator.' },
+      ]},
+      { name: 'SwiftUI', level: 5, usedIn: [
+        { name: 'Dzine Media (6 Production Apps)', type: 'experience', description: 'Built declarative UIs, custom circular ring charts, iPad-responsive layouts, and 10–15 language RTL localization.' },
+      ]},
+      { name: 'UIKit', level: 4, usedIn: [
+        { name: 'AI Music Generator & AliveChecker', type: 'project', description: 'Bridged UIKit controllers like UIActivityViewController, MessageUI, and native contact pickers into SwiftUI.' },
+      ]},
+      { name: 'Core Data', level: 5, usedIn: [
+        { name: 'Dzine Media iOS Apps', type: 'experience', description: 'Offline-first persistence across AI Humanizer, AliveChecker, and Fasting Tracker.' },
+      ]},
+      { name: 'StoreKit 2', level: 5, usedIn: [
+        { name: 'Dzine Media Subscription Paywalls', type: 'experience', description: 'Implemented native subscription paywalls with yearly/weekly tiers and entitlement gating across 6 production apps.' },
+      ]},
+      { name: 'AVFoundation', level: 4, usedIn: [
+        { name: 'GPS Map Camera & AI Music Generator', type: 'project', description: 'Built custom AVCaptureSession field camera and AVPlayer audio player with real-time scrubbing.' },
+      ]},
+      { name: 'CoreLocation & MapKit', level: 4, usedIn: [
+        { name: 'GPS Map Camera', type: 'project', description: 'Live GPS, address, weather, and multiple MapKit overlay modes with 12+ geo-stamp templates.' },
+      ]},
+      { name: 'Apple Vision OCR', level: 4, usedIn: [
+        { name: 'AI Humanizer', type: 'project', description: 'On-device live document scanning and text extraction integrated with PDF/TXT/CSV import.' },
+      ]},
+      { name: 'Combine & async/await', level: 5, usedIn: [
+        { name: 'Dzine Media iOS Apps', type: 'experience', description: 'Structured concurrency with @MainActor to maintain 60fps responsiveness on media- and data-heavy screens.' },
+      ]},
+      { name: 'Xcode', level: 5, usedIn: [
+        { name: 'App Store Submissions', type: 'experience', description: 'End-to-end profiling, debugging, localization tooling, and App Store Connect release management.' },
+      ]},
+    ],
+  },
   {
     label: 'Frontend', icon: '🖥️', color: 'border-cyan-500/30 bg-cyan-500/5',
     skills: [
