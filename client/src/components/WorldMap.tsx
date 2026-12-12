@@ -42,10 +42,10 @@ export default function WorldMap() {
 
       <ComposableMap
         projection="geoNaturalEarth1"
-        projectionConfig={{ scale: 420, center: [73.0479, 30] }}
+        projectionConfig={{ scale: 1150, center: [70.5, 31] }}
         style={{ width: '100%', height: '100%' }}
       >
-        <ZoomableGroup zoom={1} minZoom={1} maxZoom={6}>
+        <ZoomableGroup center={[70.5, 31]} zoom={1} minZoom={0.5} maxZoom={4}>
           <Geographies geography={GEO_URL}>
             {({ geographies }) =>
               geographies.map((geo) => {
@@ -98,21 +98,21 @@ export default function WorldMap() {
             <circle r={2} fill="#ffffff" />
 
             {/* Crisp location pill above pin */}
-            <g transform="translate(0, -44)">
+            <g transform="translate(0, -48)">
               <rect
-                x={-62} y={-13}
-                width={124} height={24}
-                rx={12} ry={12}
+                x={-68} y={-15}
+                width={136} height={28}
+                rx={14} ry={14}
                 fill="rgba(17,22,37,0.95)"
-                stroke="rgba(232,121,249,0.55)"
-                strokeWidth={0.9}
+                stroke="rgba(232,121,249,0.65)"
+                strokeWidth={1.1}
               />
               <text
                 textAnchor="middle"
                 dominantBaseline="central"
                 y={-1}
                 style={{
-                  fontSize: '9px',
+                  fontSize: '11px',
                   fontWeight: 700,
                   fill: '#f8fafc',
                   fontFamily: 'sans-serif',
